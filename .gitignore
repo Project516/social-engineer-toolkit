@@ -134,3 +134,7 @@ Network Trash Folder
 Temporary Items
 .apdisk
 
+## Running via python install
+
+src/logs/
+src/agreement4
